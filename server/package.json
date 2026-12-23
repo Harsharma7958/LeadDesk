@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "node src/index.js",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build": "npm run build"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
