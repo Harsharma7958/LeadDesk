@@ -2,8 +2,8 @@
 
 A small lead manager. A public enquiry form saves leads; staff log in to an admin area to search, filter, change status and export them. Built with **React (Vite) + Node/Express + MongoDB**. In production Express serves the built React app, so it deploys as one service on one origin (no CORS, simple cookies).
 
-- Live app: `https://leaddesk-frontend-z0dz.onrender.com/`
-- Admin: `<live URL>/admin` (test password sent in the email, not in this repo)
+- Live app: `https://leaddesk-1-az63.onrender.com`
+- Admin: `https://leaddesk-1-az63.onrender.com/admin` (test password sent in the email, not in this repo)
 
 ## What it does
 
