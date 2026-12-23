@@ -7,7 +7,7 @@
     "dev": "nodemon src/index.js",
     "start": "node src/index.js",
     "test": "vitest run",
-    "build": "npm run build"
+    "build": "npm install --include=dev --prefix client && npm run build --prefix client && npm install --prefix server"
   },
   "dependencies": {
     "cookie-parser": "^1.4.7",
